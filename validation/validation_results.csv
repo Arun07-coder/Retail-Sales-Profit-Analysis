@@ -1,0 +1,5 @@
+
+Test Case ID,Test Scenario,Expected Result,Actual Result,Status,Evidence
+TC01,Normal valid sales data,Calculate sales and profit correctly,Net Sales 734120 and Gross Profit 257901.32,PASS,Normal execution console output
+TC02,Missing input CSV file,Program should report missing input file,FileNotFoundError occurred when input file was missing,PASS,Missing file error screenshot
+TC03,Invalid numeric values such as negative quantity,Invalid rows should be excluded from KPI calculation,Negative quantity -2 was excluded and 2 valid rows remained,PASS,test_negative_quantity.py execution output
